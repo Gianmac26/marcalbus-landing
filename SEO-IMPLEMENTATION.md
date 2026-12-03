@@ -69,3 +69,11 @@ Para futuras páginas se debe duplicar únicamente la estructura HTML de la land
   ```
 
   Después de ejecutarlo, comprobar que no queda ninguna referencia con el valor anterior (`grep -r "?v=20261031" --include="*.html" .`).
+
+## Medición: slugs de `service`, `form_name` y regla "(web)" (dic 2026)
+
+- **Slugs de `service`** (en `whatsapp_click` y `generate_lead`; `SERVICES` en `assets/tracking.js`, por ruta): `transporte_de_personal`, `minibus_corporativo`, `taxi_ejecutivo`, `turismo_empresarial`, `alquiler_de_buses` (`/alquiler-de-buses-lima.html`), `traslados_turisticos` (`/traslados-turisticos-peru.html` y `/peru-private-transfers.html`) y `cusco_ollantaytambo`. En home, blog y legales se omite `service`. En `generate_lead` del `contactForm` manda la opción del select si coincide (`SELECT_SERVICES`, que incluye "Alquiler de buses" → `alquiler_de_buses`, aunque hoy ningún select la ofrece); si no, el slug de la página. En alquiler el select viene en "Evento o capacitación" (sin slug), así que sale `alquiler_de_buses`.
+- **`form_name`:** `generate_lead` siempre lo lleva y solo admite `contacto` (`contactForm`) o `traslado` (`tripForm`); cualquier otro valor o ausencia se normaliza a `contacto` (`normalizeFormName` en `tracking.js`, aplicado en `marcalbusSendForm` y `trackLead`).
+- **Regla "(web)":** todo mensaje prellenado de WhatsApp (`?text=` en los HTML y los mensajes que arman `marcalbus.js` y `tourism.js`) termina en `(web)`, también en las páginas EN, y no se duplica. Los enlaces sin texto prellenado no se tocan. En los HTML se añade `%20(web)` al final del `?text=`. **Excepción:** las 4 páginas legales (`politica-de-privacidad`, `privacy-policy`, `politica-de-cookies`, `cookie-policy`) no se editan, así que sus enlaces de WhatsApp siguen sin `(web)` y sus `<script>` siguen en `tracking.js?v=20261120`.
+- **Versionado:** `tracking.js`, `marcalbus.js` y `tourism.js` pasan a `?v=20261203` en todos los HTML no legales. Los 4 HTML legales siguen con `tracking.js?v=20261120` (no usan `marcalbus.js` ni `tourism.js`, no tienen formulario ni `service`, y no se tocan por la regla anterior); la próxima vez que se editen deben subirse a la versión vigente.
+- Las 4 páginas legales no se modifican sin revisión legal; sus enlaces de WhatsApp y su tracking.js?v quedan como estaban.

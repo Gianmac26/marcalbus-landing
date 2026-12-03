@@ -73,7 +73,7 @@
           T.date + ': ' + (v('tripdate') || T.none) + '\n' +
           T.pax + ': ' + v('pax') + '\n' +
           T.unit + ': ' + unit + '\n' +
-          T.details + ': ' + (v('details') || T.none);
+          T.details + ': ' + (v('details') || T.none) + ' (web)';
         if (window.marcalbusSendForm) window.marcalbusSendForm('traslado', {
           fullname: v('fullname'), email: v('email'), route: v('route'), tripdate: v('tripdate'),
           pax: v('pax'), unit: unit, details: v('details'), pagina: location.pathname

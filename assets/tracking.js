@@ -11,6 +11,7 @@
     '/minibus-corporativo-lima.html': 'minibus_corporativo',
     '/taxi-ejecutivo-lima.html': 'taxi_ejecutivo',
     '/turismo-empresarial.html': 'turismo_empresarial',
+    '/alquiler-de-buses-lima.html': 'alquiler_de_buses',
     '/traslados-turisticos-peru.html': 'traslados_turisticos',
     '/peru-private-transfers.html': 'traslados_turisticos',
     '/cusco-ollantaytambo-private-transfer.html': 'cusco_ollantaytambo'
@@ -22,7 +23,8 @@
     'transporte de personal': 'transporte_de_personal',
     'minibus corporativo': 'minibus_corporativo',
     'taxi ejecutivo': 'taxi_ejecutivo',
-    'transporte turistico': 'turismo_empresarial'
+    'transporte turistico': 'turismo_empresarial',
+    'alquiler de buses': 'alquiler_de_buses'
   };
 
   function serviceFromSelect() {
@@ -42,7 +44,13 @@
     } catch (e) { /* nunca bloquea la navegacion */ }
   }
 
+  // form_name solo admite dos valores; cualquier otro (o ausente) cae en 'contacto'.
+  function normalizeFormName(formName) {
+    return formName === 'traslado' ? 'traslado' : 'contacto';
+  }
+
   function trackLead(formName) {
+    formName = normalizeFormName(formName);
     var payload = {
       event: 'generate_lead',
       form_name: formName,
@@ -96,6 +104,7 @@
 
   // Fire-and-forget: nunca bloquea ni muestra errores; el que llama abre WhatsApp aparte.
   window.marcalbusSendForm = function (formName, fields, detail) {
+    formName = normalizeFormName(formName);
     var honeypot = document.querySelector('input[name="botcheck"]');
     if (honeypot && honeypot.checked) return;
     var body = {};

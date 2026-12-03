@@ -11,6 +11,7 @@
     '/minibus-corporativo-lima.html': 'minibus_corporativo',
     '/taxi-ejecutivo-lima.html': 'taxi_ejecutivo',
     '/turismo-empresarial.html': 'turismo_empresarial',
+    '/alquiler-de-buses-lima.html': 'alquiler_de_buses',
     '/traslados-turisticos-peru.html': 'traslados_turisticos',
     '/peru-private-transfers.html': 'traslados_turisticos',
     '/cusco-ollantaytambo-private-transfer.html': 'cusco_ollantaytambo'
@@ -22,7 +23,8 @@
     'transporte de personal': 'transporte_de_personal',
     'minibus corporativo': 'minibus_corporativo',
     'taxi ejecutivo': 'taxi_ejecutivo',
-    'transporte turistico': 'turismo_empresarial'
+    'transporte turistico': 'turismo_empresarial',
+    'alquiler de buses': 'alquiler_de_buses'
   };
 
   function serviceFromSelect() {

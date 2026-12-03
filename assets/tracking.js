@@ -44,7 +44,13 @@
     } catch (e) { /* nunca bloquea la navegacion */ }
   }
 
+  // form_name solo admite dos valores; cualquier otro (o ausente) cae en 'contacto'.
+  function normalizeFormName(formName) {
+    return formName === 'traslado' ? 'traslado' : 'contacto';
+  }
+
   function trackLead(formName) {
+    formName = normalizeFormName(formName);
     var payload = {
       event: 'generate_lead',
       form_name: formName,
@@ -98,6 +104,7 @@
 
   // Fire-and-forget: nunca bloquea ni muestra errores; el que llama abre WhatsApp aparte.
   window.marcalbusSendForm = function (formName, fields, detail) {
+    formName = normalizeFormName(formName);
     var honeypot = document.querySelector('input[name="botcheck"]');
     if (honeypot && honeypot.checked) return;
     var body = {};

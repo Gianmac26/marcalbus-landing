@@ -16,7 +16,7 @@
         `Empresa: ${empresa}\n` +
         `Correo: ${email}\n` +
         `Tipo de servicio: ${servicio}\n` +
-        `Detalle: ${mensaje || 'No indicado'}`;
+        `Detalle: ${mensaje || 'No indicado'} (web)`;
     }
 
     function sendToWhatsApp(event) {

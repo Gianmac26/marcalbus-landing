@@ -77,3 +77,11 @@ Para futuras páginas se debe duplicar únicamente la estructura HTML de la land
 - **Regla "(web)":** todo mensaje prellenado de WhatsApp (`?text=` en los HTML y los mensajes que arman `marcalbus.js` y `tourism.js`) termina en `(web)`, también en las páginas EN, y no se duplica. Los enlaces sin texto prellenado no se tocan. En los HTML se añade `%20(web)` al final del `?text=`. **Excepción:** las 4 páginas legales (`politica-de-privacidad`, `privacy-policy`, `politica-de-cookies`, `cookie-policy`) no se editan, así que sus enlaces de WhatsApp siguen sin `(web)` y sus `<script>` siguen en `tracking.js?v=20261120`.
 - **Versionado:** `tracking.js`, `marcalbus.js` y `tourism.js` pasan a `?v=20261203` en todos los HTML no legales. Los 4 HTML legales siguen con `tracking.js?v=20261120` (no usan `marcalbus.js` ni `tourism.js`, no tienen formulario ni `service`, y no se tocan por la regla anterior); la próxima vez que se editen deben subirse a la versión vigente.
 - Las 4 páginas legales no se modifican sin revisión legal; sus enlaces de WhatsApp y su tracking.js?v quedan como estaban.
+
+## Blog en inglés: guías de viaje (dic 2026)
+
+- Artículos: `blog/paying-in-peru-cash-cards-yape-plin-exchange.html` y `blog/best-restaurants-lima-cusco.html` (`lang="en"`, plantilla de `blog/precio-combustible-transporte-empresarial.html`, JSON-LD `Article` con `author`/`publisher` por `@id` `https://marcalbus.com/#organization`).
+- Enlazados desde la sección `#travel-tips` de `peru-private-transfers.html`, desde el listado `#recursos` de la home y entre sí. CTA a `peru-private-transfers.html#quote` y WhatsApp con texto que termina en `(web)`; `tracking.js` los registra como `whatsapp_click` (blog: sin `service`).
+- Imágenes en `assets/img/blog/` (WebP; principal 1600 px, internas 800 px; og:image JPEG 1200x630). Créditos en `assets/img/blog/CREDITS.md`. Como la carpeta está bajo `/assets/`, se sirven `immutable`: si se cambia una imagen, renombrar el archivo.
+- No se editó ningún JS/CSS, así que no hubo bump de `?v`. Sitemap: 2 URLs nuevas y `lastmod` 2026-12-03 en home y `peru-private-transfers.html` (cambio visible).
+- Las 4 páginas legales no se modifican sin revisión legal; sus enlaces de WhatsApp y su tracking.js?v quedan como estaban.

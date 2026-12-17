@@ -99,6 +99,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://marcalbus.com/transfer-arequipa</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://marcalbus.com/politica-de-privacidad.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://marcalbus.com/politica-de-privacidad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://marcalbus.com/privacy-policy.html"/>

@@ -16,7 +16,9 @@
     '/peru-private-transfers.html': 'traslados_turisticos',
     '/cusco-ollantaytambo-private-transfer.html': 'cusco_ollantaytambo',
     '/transfer-cusco': 'traslados_cusco',
-    '/transfer-cusco.html': 'traslados_cusco'
+    '/transfer-cusco.html': 'traslados_cusco',
+    '/transfer-arequipa': 'traslados_arequipa',
+    '/transfer-arequipa.html': 'traslados_arequipa'
   };
 
   // contactForm: la opcion del select manda si coincide; si no, el servicio de la pagina (SERVICES).

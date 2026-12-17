@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
+try{if(localStorage.getItem('marcalbus_consent')==='granted'){gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'})}}catch(e){}
+</script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T93CCWPW');</script>
+  <!-- End Google Tag Manager -->
+  <!-- OpenAI Ads Pixel (el SDK solo se carga con consentimiento: ver assets/consent.js) -->
+  <script>
+  (function (w, d, s, u) {
+    if (w.oaiq) return;
+    var q = function () { q.q.push(arguments); };
+    q.q = [];
+    w.oaiq = q;
+    var loaded = false;
+    w.marcalbusLoadOaiq = function () {
+      if (loaded) return;
+      loaded = true;
+      var js = d.createElement(s);
+      js.async = true;
+      js.src = u;
+      var f = d.getElementsByTagName(s)[0];
+      f.parentNode.insertBefore(js, f);
+    };
+    try { if (localStorage.getItem('marcalbus_consent') === 'granted') w.marcalbusLoadOaiq(); } catch (e) {}
+  })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+  oaiq("init", { pixelId: "JToCboSK3wmFopSPa69rPd" });
+  </script>
+  <!-- End OpenAI Ads Pixel -->
+  <title>Traslados Aeropuerto Arequipa, Colca y Mollendo | Grupos 7-30 | MarcalBus</title>
+  <meta name="description" content="Traslado privado desde el aeropuerto de Arequipa a tu hotel, al Cañón del Colca, Mollendo, Puno o Cusco. Camionetas y vans para grupos de 7 a 30 pasajeros. Cotiza ahora.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://marcalbus.com/transfer-arequipa">
+  <meta property="og:title" content="Traslados Aeropuerto Arequipa y Cañón del Colca | MarcalBus">
+  <meta property="og:description" content="Traslado privado aeropuerto Arequipa, ciudad, Colca, playas y Puno para grupos. Puntuales y confiables. Cotiza por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://marcalbus.com/transfer-arequipa">
+  <meta property="og:image" content="https://marcalbus.com/img/og-marcalbus.jpg">
+  <meta property="og:locale" content="es_PE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Traslados Aeropuerto Arequipa | MarcalBus">
+  <meta name="twitter:description" content="Traslados privados en Arequipa para grupos de 7 a 30 pasajeros. Aeropuerto, ciudad, Colca, Mollendo y Puno.">
+  <meta name="twitter:image" content="https://marcalbus.com/img/og-marcalbus.jpg">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/img/destinos/arequipa-cusco-480.webp 480w, /img/destinos/arequipa-cusco-800.webp 800w, /img/destinos/arequipa-cusco-1200.webp 1200w" imagesizes="(max-width:430px) 266px, (max-width:760px) 400px, 50vw" fetchpriority="high">
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2?v=20261031" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/fonts.css?v=20261031">
+  <link rel="stylesheet" href="/assets/marcalbus.css?v=20261217c">
+  <link rel="stylesheet" href="/assets/tourism.css?v=20261028">
+  <style>
+    /* Solo /transfer-arequipa: botón de llamada y barra fija de contacto en móvil */
+    .btn-call { border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.06); color: #fff; }
+    .btn-call:hover, .btn-call:focus-visible { border-color: rgba(87,232,255,.6); color: var(--cyan); }
+    .hero-actions.three { flex-wrap: wrap; }
+    .call-line { margin-top: 14px; color: var(--muted); font-size: .95rem; }
+    .call-line a { color: var(--text, #fff); font-weight: 800; }
+    .pain-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 34px; }
+    .pain-item { padding: 20px 22px; border-radius: 22px; border: 1px solid rgba(255,120,120,.18); background: rgba(255,90,90,.05); }
+    .pain-item h3 { margin: 0 0 6px; font-size: 1.02rem; }
+    .pain-item p { margin: 0; color: var(--muted); font-size: .93rem; line-height: 1.6; }
+    .route-time-tag { display: inline-block; margin-bottom: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(87,232,255,.1); color: var(--cyan); font-size: .78rem; font-weight: 800; }
+    .aqp-photos { grid-template-columns: repeat(3, 1fr); }
+    .aqp-photos img { height: 240px; }
+    .cta-bar-mobile { display: none; }
+    @media (max-width: 760px) {
+      .pain-list { grid-template-columns: 1fr; }
+      .aqp-photos { grid-template-columns: 1fr; }
+      .cta-bar-mobile { display: flex; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 85; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(3,7,18,.95); border-top: 1px solid rgba(255,255,255,.1); }
+      .cta-bar-mobile .btn { flex: 1; min-height: 46px; padding: 10px 12px; font-size: .9rem; }
+      body { padding-bottom: 72px; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://marcalbus.com/#organization", "name": "MarcalBus", "url": "https://marcalbus.com/", "telephone": "+51928672932", "priceRange": "$$", "image": "https://marcalbus.com/img/og-marcalbus.jpg", "logo": "https://marcalbus.com/img/og-marcalbus.jpg", "areaServed": [{"@type": "City", "name": "Lima Metropolitana"},{"@type": "City", "name": "Callao"}, {"@type": "Country", "name": "Perú"}], "address": {"@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://marcalbus.com/transfer-arequipa#service", "name": "Traslados privados Aeropuerto Arequipa, Cañón del Colca y sur del Perú", "serviceType": "Traslado privado de aeropuerto y turístico", "provider": {"@id": "https://marcalbus.com/#organization"}, "areaServed": [{"@type": "City", "name": "Arequipa"}, {"@type": "Place", "name": "Cañón del Colca"}, {"@type": "City", "name": "Mollendo"}, {"@type": "City", "name": "Puno"}], "inLanguage": "es", "url": "https://marcalbus.com/transfer-arequipa", "description": "Traslado privado desde el aeropuerto de Arequipa hacia hoteles, ciudad, Cañón del Colca, Mollendo, Mejía, Puno y Cusco, con retornos. Camionetas para 4 pasajeros y unidades para grupos de 7 a 30 pasajeros.", "offers": {"@type": "Offer", "priceCurrency": "PEN", "availability": "https://schema.org/InStock", "description": "Cotización personalizada según ruta, fecha y número de pasajeros"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿El precio es por vehículo o por persona?", "acceptedAnswer": {"@type": "Answer", "text": "El servicio es privado y el precio es por vehículo, no por persona. Mientras más grande el grupo, más conviene."}}, {"@type": "Question", "name": "¿Hacen recojo en el aeropuerto de Arequipa con cartel?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Coordinamos el recojo en la zona de llegadas del aeropuerto Rodríguez Ballón con identificación del pasajero, para que encuentres a tu conductor sin buscar."}}, {"@type": "Question", "name": "¿Atienden grupos de 7 a 30 personas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Trabajamos con vans, Sprinter y minibuses para grupos de 7 a 30 pasajeros, además de camionetas para 4 personas. Para grupos más grandes combinamos unidades."}}, {"@type": "Question", "name": "¿Hacen traslados al Cañón del Colca?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Hacemos traslados privados de Arequipa a Chivay y al valle del Colca, de ida o con retorno, con paradas de descanso por la altura. Si tienes un tour contratado, coordinamos los horarios con él."}}, {"@type": "Question", "name": "¿Puedo reservar ida y vuelta?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Realizamos traslados de ida y de retorno desde y hacia el aeropuerto, la ciudad, el Colca, las playas de Mollendo y Mejía y Puno. Puedes cotizar todo en una sola solicitud."}}, {"@type": "Question", "name": "¿Qué pasa si mi vuelo se retrasa?", "acceptedAnswer": {"@type": "Answer", "text": "Al reservar, envíanos tu número de vuelo. Si hay un retraso, avísanos por WhatsApp o al 939 373 078 y coordinamos el recojo según la nueva hora de llegada."}}, {"@type": "Question", "name": "¿Con cuánta anticipación debo reservar?", "acceptedAnswer": {"@type": "Answer", "text": "Lo antes posible, sobre todo en temporada alta, feriados largos y el aniversario de Arequipa en agosto. También atendemos pedidos de último momento según disponibilidad."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://marcalbus.com/"}, {"@type": "ListItem", "position": 2, "name": "Traslados turísticos", "item": "https://marcalbus.com/traslados-turisticos-peru.html"}, {"@type": "ListItem", "position": 3, "name": "Traslados en Arequipa", "item": "https://marcalbus.com/transfer-arequipa"}]}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CCWPW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="nav"><div class="container nav-inner">
+    <a class="brand" href="/" aria-label="MarcalBus inicio"><span class="brand-mark" aria-hidden="true">M</span><span>MarcalBus</span></a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#rutas">Rutas</a><a href="#vehiculos">Vehículos</a><a href="#como-funciona">Cómo funciona</a><div class="nav-dropdown nav-dropdown-tourism"><a href="/transfer-cusco" class="nav-dropdown-trigger" data-toggle-only aria-haspopup="true" aria-expanded="false" aria-controls="menu-turismo">Turismo Nacional<span class="nav-caret" aria-hidden="true"></span></a><div class="nav-submenu" id="menu-turismo"><ul aria-label="Turismo nacional"><li><a href="/peru-private-transfers.html" lang="en" hreflang="en">Tourist transfers</a></li><li><a href="/transfer-cusco">Traslados en Cusco</a></li><li><a href="/transfer-arequipa" aria-current="page">Traslados en Arequipa</a></li></ul></div></div>
+      <a href="#cotizar" class="btn btn-primary">Cotizar</a>
+    </nav>
+  </div></header>
+
+  <main id="inicio" class="seo-page seo-compact-headline">
+    <!-- 1. Hero -->
+    <section class="hero seo-hero"><div class="container hero-layout">
+      <div class="hero-copy">
+        <a class="back-home" href="/">← Volver al inicio</a>
+        <div class="hero-badge"><span class="pulse" aria-hidden="true"></span> Arequipa · Colca · Mollendo · Puno</div>
+        <h1>Traslados privados desde el <span class="gradient-text">Aeropuerto de Arequipa</span> para grupos de 7 a 30 pasajeros</h1>
+        <p>Te recogemos en el aeropuerto y te llevamos a tu hotel, al Cañón del Colca, a las playas de Mollendo y Mejía o a tu siguiente destino en el sur. Unidad solo para tu grupo, conductor puntual y coordinación por WhatsApp de principio a fin.</p>
+        <div class="hero-actions three"><a class="btn btn-whatsapp" href="https://wa.me/12059476311?text=Hola%2C%20quiero%20cotizar%20un%20traslado%20en%20Arequipa.%20Vengo%20de%20la%20p%C3%A1gina%20transfer-arequipa." id="waHero" target="_blank" rel="noopener">Cotizar por WhatsApp</a><a class="btn btn-call" href="tel:+51939373078" id="callHero">Llamar 939 373 078</a></div>
+        <div class="mini-proof"><span><strong>Camionetas para 4 y unidades para grupos de 7 a 30.</strong> Precio por vehículo, no por persona.</span></div>
+      </div>
+      <div class="product-shot seo-hero-visual">
+        <img src="/img/destinos/arequipa-cusco-1200.webp" srcset="/img/destinos/arequipa-cusco-480.webp 480w, /img/destinos/arequipa-cusco-800.webp 800w, /img/destinos/arequipa-cusco-1200.webp 1200w" sizes="(max-width:430px) 266px, (max-width:760px) 400px, 50vw" width="1200" height="903" alt="Vista panorámica de Arequipa con el volcán Misti al fondo, punto de partida de traslados privados desde el aeropuerto." fetchpriority="high">
+        <div class="seo-visual-caption"><strong>Aeropuerto de Arequipa → tu destino</strong><span>Ciudad, Colca, playas o Puno, con retorno</span></div>
+      </div>
+    </div></section>
+    <nav class="breadcrumb container" aria-label="Breadcrumb"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/traslados-turisticos-peru.html">Traslados turísticos</a><span aria-hidden="true">/</span><span>Traslados en Arequipa</span></nav>
+
+    <!-- 2. Problema que resolvemos -->
+    <section class="section" id="problema"><div class="container">
+      <span class="eyebrow">Lo que evitamos</span><h2 class="section-title">Moverte por Arequipa con un grupo no tiene por qué ser complicado.</h2>
+      <p class="section-copy">Arequipa es la puerta del sur: el Colca, las playas, Puno y Cusco. Son trayectos largos y de altura, y con un grupo no hay espacio para improvisar.</p>
+      <div class="pain-list">
+        <article class="pain-item reveal"><h3>Taxis y colectivos para un grupo entero</h3><p>Varios autos, precios distintos y gente que llega a destiempo. Con una sola unidad, todos viajan juntos.</p></article>
+        <article class="pain-item reveal"><h3>Rutas de altura sin planificación</h3><p>Camino al Colca se pasa por zonas sobre los 4,800 m. Planificamos paradas de descanso y un ritmo cómodo para el grupo.</p></article>
+        <article class="pain-item reveal"><h3>Buses de horario fijo</h3><p>Salir cuando quiere la empresa, no cuando le conviene a tu grupo. Con un traslado privado tú pones la hora.</p></article>
+        <article class="pain-item reveal"><h3>Nadie a quien llamar</h3><p>Si el vuelo se retrasa o cambia el plan, tienes contacto directo con nosotros por WhatsApp y teléfono.</p></article>
+      </div>
+    </div></section>
+
+    <!-- 3. Rutas principales -->
+    <section class="section seo-band" id="rutas"><div class="container">
+      <span class="eyebrow">Rutas principales</span><h2 class="section-title">Traslados en Arequipa, Colca, playas y el sur del Perú.</h2>
+      <p class="section-copy">Los traslados que más nos piden. Todos son privados, de ida o con retorno, y se cotizan según tu fecha y el tamaño de tu grupo.</p>
+      <div class="seo-grid seo-grid-3">
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><span class="route-time-tag">~20-30 min</span><h3>Aeropuerto de Arequipa → Hotel en la ciudad</h3><p>Recojo en el aeropuerto Rodríguez Ballón con identificación del pasajero y traslado directo a tu hotel en el Centro Histórico, Yanahuara o Cayma.</p><p><a class="route-link" href="#cotizar" data-route="Aeropuerto Arequipa - Hotel en la ciudad">Cotizar este traslado →</a></p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><span class="route-time-tag">~3 h 30 a Chivay</span><h3>Arequipa → Cañón del Colca</h3><p>Hasta Chivay o tu hotel en el valle, con paradas para descansar y fotos. Se puede extender a la Cruz del Cóndor.</p><p><a class="route-link" href="#cotizar" data-route="Arequipa - Cañón del Colca">Cotizar este traslado →</a></p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><span class="route-time-tag">~2 h</span><h3>Arequipa → Mollendo y Mejía</h3><p>Escapadas de playa para familias, promociones y grupos de trabajo, de ida y vuelta en el día o con estadía.</p><p><a class="route-link" href="#cotizar" data-route="Arequipa - Mollendo / Mejía">Cotizar este traslado →</a></p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><span class="route-time-tag">~5-6 h</span><h3>Arequipa → Puno</h3><p>Directo a Puno y el Lago Titicaca, con paradas en la Reserva de Salinas y Aguada Blanca según el plan del grupo.</p><p><a class="route-link" href="#cotizar" data-route="Arequipa - Puno">Cotizar este traslado →</a></p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><span class="route-time-tag">Ruta larga</span><h3>Arequipa → Cusco</h3><p>Cruza los Andes del sur en una sola unidad, con paradas de descanso planificadas. <a href="/transfer-cusco">Ver traslados en Cusco</a>.</p><p><a class="route-link" href="#cotizar" data-route="Arequipa - Cusco">Cotizar este traslado →</a></p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><span class="route-time-tag">A medida</span><h3>Otro traslado en Arequipa</h3><p>Campiña, Sabandía, eventos, terminal terrestre o retorno al aeropuerto. Cuéntanos tu recorrido y lo armamos.</p><p><a class="route-link" href="#cotizar" data-route="Otro traslado en Arequipa">Cotizar mi traslado →</a></p></div></div></article>
+      </div>
+      <div class="fleet-photos aqp-photos">
+        <figure><img src="/img/destinos/arequipa-plaza-800.webp" srcset="/img/destinos/arequipa-plaza-480.webp 480w, /img/destinos/arequipa-plaza-800.webp 800w, /img/destinos/arequipa-plaza-1200.webp 1200w" sizes="(max-width:900px) calc(100vw - 40px), 33vw" width="800" height="450" alt="Plaza de Armas de Arequipa con la catedral de sillar y el volcán Misti" loading="lazy" decoding="async"><figcaption>Plaza de Armas y el Misti</figcaption></figure>
+        <figure><img src="/img/destinos/arequipa-santa-catalina-800.webp" srcset="/img/destinos/arequipa-santa-catalina-480.webp 480w, /img/destinos/arequipa-santa-catalina-800.webp 800w, /img/destinos/arequipa-santa-catalina-1200.webp 1200w" sizes="(max-width:900px) calc(100vw - 40px), 33vw" width="800" height="450" alt="Calle colorida del Monasterio de Santa Catalina en Arequipa" loading="lazy" decoding="async"><figcaption>Monasterio de Santa Catalina</figcaption></figure>
+        <figure><img src="/img/destinos/colca-800.webp" srcset="/img/destinos/colca-480.webp 480w, /img/destinos/colca-800.webp 800w, /img/destinos/colca-1200.webp 1200w" sizes="(max-width:900px) calc(100vw - 40px), 33vw" width="800" height="450" alt="Cañón del Colca con andenes y cóndor, traslado privado desde Arequipa" loading="lazy" decoding="async"><figcaption>Cañón del Colca</figcaption></figure>
+      </div>
+      <p class="extend-more">¿Sigues viaje por el Perú? <a class="route-link" href="/traslados-turisticos-peru.html#routes">Ver todas las rutas →</a></p>
+    </div></section>
+
+    <!-- 4. Por qué MarcalBus -->
+    <section class="section" id="por-que"><div class="container">
+      <span class="eyebrow">Por qué MarcalBus</span><h2 class="section-title">Responsabilidad y puntualidad, en cada traslado.</h2>
+      <div class="seo-grid seo-grid-3">
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><h3>Puntualidad que se cumple</h3><p>Coordinamos la hora con tu vuelo o tu itinerario y confirmamos el recojo antes del servicio.</p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><h3>Conductores que conocen el sur</h3><p>Conductores con experiencia en Arequipa, la ruta al Colca y las carreteras hacia Puno y la costa.</p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><h3>Servicio 100% privado</h3><p>La unidad es solo para tu grupo. Sin paradas para recoger a otros pasajeros.</p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><h3>Precio claro por vehículo</h3><p>Cotizas una vez y sabes cuánto pagas. Sin cobros por persona ni sorpresas al llegar.</p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><h3>Más de 10 años en transporte</h3><p>Un equipo con experiencia moviendo grupos, empresas y viajeros por todo el Perú.</p></div></div></article>
+        <article class="feature-card reveal"><div class="card-inner"><div class="feature-check">✓</div><div><h3>Contacto directo</h3><p>Hablas con una persona por WhatsApp o teléfono, antes y durante tu viaje.</p></div></div></article>
+      </div>
+    </div></section>
+
+    <!-- 5. Cómo funciona -->
+    <section class="section seo-band" id="como-funciona"><div class="container">
+      <span class="eyebrow">Cómo funciona</span><h2 class="section-title">Reserva tu traslado en tres pasos.</h2>
+      <div class="process-grid">
+        <article class="process-card reveal"><div class="card-inner"><div class="step" aria-hidden="true">1</div><h3>Cuéntanos tu viaje</h3><p>Fecha, número de vuelo, cantidad de pasajeros, maletas y destino. Por WhatsApp o con el formulario.</p></div></article>
+        <article class="process-card reveal"><div class="card-inner"><div class="step" aria-hidden="true">2</div><h3>Recibe tu cotización</h3><p>Te recomendamos la unidad adecuada y te enviamos un precio claro por vehículo.</p></div></article>
+        <article class="process-card reveal"><div class="card-inner"><div class="step" aria-hidden="true">3</div><h3>Te esperamos al llegar</h3><p>Confirmamos el servicio y el conductor te espera con tu nombre. Tú solo te subes y disfrutas Arequipa.</p></div></article>
+      </div>
+    </div></section>
+
+    <!-- 6. Vehículos -->
+    <section class="section" id="vehiculos"><div class="container">
+      <span class="eyebrow">Unidades afiliadas</span><h2 class="section-title">Desde camionetas para 4 hasta unidades para 30 pasajeros.</h2>
+      <p class="section-copy">Elegimos la unidad según tu grupo y tu equipaje, para que pagues solo el espacio que necesitas. Todas con aire acondicionado y en buen estado.</p>
+      <div class="fleet-grid">
+        <article class="unit-card reveal"><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="10" y="14" width="100" height="28" rx="9"/><rect x="24" y="20" width="26" height="12" rx="3"/><rect x="56" y="20" width="26" height="12" rx="3"/><circle cx="30" cy="46" r="6" fill="#030712"/><circle cx="90" cy="46" r="6" fill="#030712"/></svg><span class="unit-pax">Hasta 4</span><h3>Camioneta / SUV</h3><p>Para parejas, familias y grupos pequeños con equipaje.</p></article>
+        <article class="unit-card reveal"><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="8" width="108" height="34" rx="9"/><rect x="18.0" y="18" width="21.0" height="14" rx="3"/><rect x="44.0" y="18" width="21.0" height="14" rx="3"/><rect x="70.0" y="18" width="21.0" height="14" rx="3"/><circle cx="26" cy="46" r="6" fill="#030712"/><circle cx="94" cy="46" r="6" fill="#030712"/></svg><span class="unit-pax">Hasta 7</span><h3>Mini Van</h3><p>Tipo Hyundai H1. Ideal para grupos pequeños.</p></article>
+        <article class="unit-card reveal"><svg viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="8" width="108" height="34" rx="9"/><rect x="18.0" y="18" width="14.5" height="14" rx="3"/><rect x="37.5" y="18" width="14.5" height="14" rx="3"/><rect x="57.0" y="18" width="14.5" height="14" rx="3"/><rect x="76.5" y="18" width="14.5" height="14" rx="3"/><circle cx="26" cy="46" r="6" fill="#030712"/><circle cx="94" cy="46" r="6" fill="#030712"/></svg><span class="unit-pax">Hasta 19</span><h3>Mercedes-Benz Sprinter</h3><p>La favorita para grupos medianos y mucho equipaje.</p></article>
+        <article class="unit-card reveal"><svg viewBox="0 0 220 60" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="8" width="208" height="34" rx="9"/><rect x="18.0" y="18" width="30.6" height="14" rx="3"/><rect x="53.6" y="18" width="30.6" height="14" rx="3"/><rect x="89.2" y="18" width="30.6" height="14" rx="3"/><rect x="124.8" y="18" width="30.6" height="14" rx="3"/><rect x="160.4" y="18" width="30.6" height="14" rx="3"/><circle cx="26" cy="46" r="6" fill="#030712"/><circle cx="194" cy="46" r="6" fill="#030712"/></svg><span class="unit-pax">Hasta 25</span><h3>Mini Bus</h3><p>Para delegaciones, tours y grupos de colegio.</p></article>
+        <article class="unit-card reveal"><svg viewBox="0 0 220 60" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="8" width="208" height="34" rx="9"/><rect x="18.0" y="18" width="24.7" height="14" rx="3"/><rect x="47.7" y="18" width="24.7" height="14" rx="3"/><rect x="77.3" y="18" width="24.7" height="14" rx="3"/><rect x="107.0" y="18" width="24.7" height="14" rx="3"/><rect x="136.7" y="18" width="24.7" height="14" rx="3"/><rect x="166.3" y="18" width="24.7" height="14" rx="3"/><circle cx="26" cy="46" r="6" fill="#030712"/><circle cx="194" cy="46" r="6" fill="#030712"/></svg><span class="unit-pax">Hasta 30+</span><h3>Mini Bus grande</h3><p>Grupos de 26 a 33 pasajeros en una sola unidad.</p></article>
+      </div>
+      <p class="fleet-note">¿Grupo más grande? Combinamos unidades para que todos viajen coordinados.</p>
+      <div class="fleet-photos">
+        <figure><img src="/img/marcalbus_minibus-800.webp" srcset="/img/marcalbus_minibus-800.webp 800w, /img/marcalbus_minibus-1200.webp 1200w" sizes="(max-width:900px) calc(100vw - 40px), 50vw" width="800" height="450" alt="Van Mercedes-Benz Sprinter privada para traslados de grupos desde el aeropuerto de Arequipa" loading="lazy" decoding="async"><figcaption>Sprinter para grupos de hasta 19 pasajeros</figcaption></figure>
+        <figure><img src="/img/marcalbus_turismo-800.webp" srcset="/img/marcalbus_turismo-800.webp 800w, /img/marcalbus_turismo-1200.webp 1200w" sizes="(max-width:900px) calc(100vw - 40px), 50vw" width="800" height="450" alt="Unidad para grupos grandes en carretera andina, traslado privado de Arequipa al Colca" loading="lazy" decoding="async"><figcaption>Unidades para grupos grandes y rutas largas</figcaption></figure>
+      </div>
+    </div></section>
+
+    <!-- 7. Formulario de cotización -->
+    <section class="cta" id="cotizar"><div class="container cta-box">
+      <div class="reveal"><span class="eyebrow">Cotiza tu traslado</span><h2>Cuéntanos tu llegada y te enviamos <span class="cta-strong">tu cotización</span>.</h2><p>Completa el formulario y se abrirá WhatsApp con tus datos listos para enviar. Si prefieres, llámanos.</p><a class="btn btn-whatsapp" href="https://wa.me/12059476311?text=Hola%2C%20quiero%20cotizar%20un%20traslado%20en%20Arequipa.%20Vengo%20de%20la%20p%C3%A1gina%20transfer-arequipa." id="waCta" target="_blank" rel="noopener">Cotizar por WhatsApp</a><p class="call-line">O llama al <a href="tel:+51939373078" id="callCta">939 373 078</a></p></div>
+      <!-- El envío usa assets/tourism.js: manda una copia a ventas@marcalbus.com (Web3Forms) y abre WhatsApp con el mensaje armado. -->
+      <form class="contact-form" id="tripForm"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <div class="form-row">
+          <div class="field"><label for="fullname">Nombre completo</label><input id="fullname" name="fullname" type="text" placeholder="Tu nombre" required autocomplete="name"></div>
+          <div class="field"><label for="email">Correo (opcional)</label><input id="email" name="email" type="email" placeholder="tu@correo.com" autocomplete="email"></div>
+        </div>
+        <div class="field"><label for="route">Traslado</label><select id="route" name="route" required><option selected>Aeropuerto Arequipa - Hotel en la ciudad</option><option>Arequipa - Cañón del Colca</option><option>Arequipa - Mollendo / Mejía</option><option>Arequipa - Puno</option><option>Arequipa - Cusco</option><option>Ida y vuelta (aeropuerto + retorno)</option><option>Otro traslado en Arequipa</option></select></div>
+        <div class="form-row three">
+          <div class="field"><label for="tripdate">Fecha</label><input id="tripdate" name="tripdate" type="date"></div>
+          <div class="field"><label for="pax">Pasajeros</label><input id="pax" name="pax" type="number" min="1" max="500" inputmode="numeric" required></div>
+          <div class="field"><label for="unit">Vehículo</label><select id="unit" name="unit"><option value="">No estoy seguro, recomiéndenme uno</option><option value="Camioneta - 4">Camioneta (hasta 4)</option><option value="Mini Van (H1) - 7">Mini Van (hasta 7)</option><option value="Mercedes-Benz Sprinter - 19">Mercedes-Benz Sprinter (hasta 19)</option><option value="Mini Bus - 25">Mini Bus (hasta 25)</option><option value="Mini Bus - 33">Mini Bus (hasta 33)</option></select></div>
+        </div>
+        <p class="unit-hint" id="unitHint" aria-live="polite"></p>
+        <div class="field"><label for="details">Detalle del traslado</label><textarea id="details" name="details" placeholder="Número de vuelo, hotel o destino, cantidad de maletas, retorno"></textarea></div>
+        <button type="submit" class="btn btn-primary submit">Solicitar cotización por WhatsApp →</button>
+      </form>
+    </div></section>
+
+    <!-- 8. FAQ -->
+    <section class="section seo-faq" id="faq"><div class="container seo-narrow">
+      <span class="eyebrow">Preguntas frecuentes</span><h2 class="section-title">Preguntas frecuentes sobre traslados en Arequipa</h2>
+      <details><summary>¿El precio es por vehículo o por persona?</summary><p>El servicio es privado y el precio es por vehículo, no por persona. Mientras más grande el grupo, más conviene.</p></details><details><summary>¿Hacen recojo en el aeropuerto de Arequipa con cartel?</summary><p>Sí. Coordinamos el recojo en la zona de llegadas del aeropuerto Rodríguez Ballón con identificación del pasajero, para que encuentres a tu conductor sin buscar.</p></details><details><summary>¿Atienden grupos de 7 a 30 personas?</summary><p>Sí. Trabajamos con vans, Sprinter y minibuses para grupos de 7 a 30 pasajeros, además de camionetas para 4 personas. Para grupos más grandes combinamos unidades.</p></details><details><summary>¿Hacen traslados al Cañón del Colca?</summary><p>Sí. Hacemos traslados privados de Arequipa a Chivay y al valle del Colca, de ida o con retorno, con paradas de descanso por la altura. Si tienes un tour contratado, coordinamos los horarios con él.</p></details><details><summary>¿Puedo reservar ida y vuelta?</summary><p>Sí. Realizamos traslados de ida y de retorno desde y hacia el aeropuerto, la ciudad, el Colca, las playas de Mollendo y Mejía y Puno. Puedes cotizar todo en una sola solicitud.</p></details><details><summary>¿Qué pasa si mi vuelo se retrasa?</summary><p>Al reservar, envíanos tu número de vuelo. Si hay un retraso, avísanos por WhatsApp o al 939 373 078 y coordinamos el recojo según la nueva hora de llegada.</p></details><details><summary>¿Con cuánta anticipación debo reservar?</summary><p>Lo antes posible, sobre todo en temporada alta, feriados largos y el aniversario de Arequipa en agosto. También atendemos pedidos de último momento según disponibilidad.</p></details>
+    </div></section>
+
+    <!-- 9. CTA final -->
+    <section class="section seo-band" id="cta-final"><div class="container seo-narrow" style="text-align:center">
+      <span class="eyebrow">Tu llegada, resuelta</span><h2 class="section-title">Aterriza en Arequipa sabiendo que alguien te espera.</h2>
+      <p class="section-copy" style="margin-left:auto;margin-right:auto">Escríbenos hoy con tu fecha y número de pasajeros. Te respondemos con la unidad recomendada y el precio de tu traslado.</p>
+      <div class="hero-actions three" style="justify-content:center"><a class="btn btn-whatsapp" href="https://wa.me/12059476311?text=Hola%2C%20quiero%20cotizar%20un%20traslado%20en%20Arequipa.%20Vengo%20de%20la%20p%C3%A1gina%20transfer-arequipa." id="waFinal" target="_blank" rel="noopener">Cotizar por WhatsApp</a><a class="btn btn-call" href="tel:+51939373078" id="callFinal">Llamar 939 373 078</a></div>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">M</span><span>MarcalBus</span></div>
+    <div>Traslados privados en Arequipa, Colca, Mollendo y el sur del Perú</div>
+    <div class="footer-links"><a href="/traslados-turisticos-peru.html">Traslados turísticos en Perú</a><a href="/transfer-cusco">Traslados en Cusco</a><a href="https://wa.me/12059476311?text=Hola%2C%20quiero%20cotizar%20un%20traslado%20en%20Arequipa.%20Vengo%20de%20la%20p%C3%A1gina%20transfer-arequipa." id="waFooter" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+51939373078" id="footerPhoneLink">939 373 078</a><a href="/politica-de-privacidad.html">Privacidad</a><a href="/politica-de-cookies.html">Cookies</a><a href="#cookie-settings" data-cookie-settings>Configuración de cookies</a></div>
+  </div></footer>
+  <!-- Barra fija de contacto (solo móvil, ver <style> en el head) y botón flotante (escritorio) -->
+  <div class="cta-bar-mobile"><a class="btn btn-whatsapp" href="https://wa.me/12059476311?text=Hola%2C%20quiero%20cotizar%20un%20traslado%20en%20Arequipa.%20Vengo%20de%20la%20p%C3%A1gina%20transfer-arequipa." id="waBar" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-call" href="tel:+51939373078" id="callBar">Llamar</a></div>
+  <a class="whatsapp-float" href="https://wa.me/12059476311?text=Hola%2C%20quiero%20cotizar%20un%20traslado%20en%20Arequipa.%20Vengo%20de%20la%20p%C3%A1gina%20transfer-arequipa." id="waFloat" aria-label="Cotiza por WhatsApp" target="_blank" rel="noopener">💬</a>
+  <script src="/assets/consent.js?v=20261119" defer></script><script src="/assets/tracking.js?v=20261217b" defer></script>
+  <script src="/assets/marcalbus.js?v=20261217" defer></script>
+  <script src="/assets/tourism.js?v=20261217b" defer></script>
+<script src="/assets/nav.js?v=20261217d" defer></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /* MarcalBus - formulario y WhatsApp para las paginas de turismo (EN/ES) */
 (function () {
-  var NUMBER = '51928672932';
+  var NUMBER = '12059476311';
   var LANG = (document.documentElement.lang || 'es').toLowerCase().indexOf('en') === 0 ? 'en' : 'es';
 
   var T = {

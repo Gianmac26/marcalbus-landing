@@ -690,3 +690,17 @@
     .back-home { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; padding: 9px 16px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05); color: #e6edf7; font-size: 0.88rem; font-weight: 750; transition: border-color .2s ease, color .2s ease; }
     .back-home:hover, .back-home:focus-visible { border-color: rgba(87, 232, 255, 0.6); color: var(--cyan); }
     .hero-copy > .back-home + .hero-badge { display: flex; width: fit-content; }
+    .route-card[id] { scroll-margin-top: 96px; }
+    @media (max-width: 480px) {
+      .nav-links:has(.nav-dropdown) .lang-switch { display: none !important; }
+      .nav-links:has(.nav-dropdown) .nav-submenu .nav-submenu-extra { display: block; border-top: 1px solid rgba(255, 255, 255, 0.08); margin-top: 6px; padding-top: 6px; }
+    }
+    @media (max-width: 400px) {
+      .nav .brand { gap: 8px; font-size: 1.05rem; }
+      .nav .brand-mark { width: 34px; height: 34px; border-radius: 12px; }
+      .nav .nav-links a.nav-dropdown-trigger { margin-right: 10px; font-size: 0.76rem; }
+      .nav .nav-links .btn { padding: 10px 12px; }
+    }
+    @media (max-width: 339px) {
+      .nav .brand > span:not(.brand-mark) { display: none; }
+    }

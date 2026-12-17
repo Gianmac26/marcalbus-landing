@@ -28,6 +28,13 @@
       dd.classList.add('is-dismissed');
       trigger.focus();
     });
+    dd.querySelectorAll('.nav-submenu a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        setOpen(false);
+        dd.classList.add('is-dismissed');
+        if (!touchMode.matches) a.blur();
+      });
+    });
     document.addEventListener('click', function (e) { if (!dd.contains(e.target)) setOpen(false); });
   });
 })();

@@ -34,6 +34,8 @@
 
   function suggestUnit(pax) {
     if (!pax || pax < 1) return '';
+    // /transfer-cusco ofrece camioneta para 4: solo se sugiere si el select la incluye
+    if (pax <= 4 && document.querySelector('#unit option[value="Camioneta - 4"]')) return 'Camioneta - 4';
     if (pax <= 7) return 'Mini Van (H1) - 7';
     if (pax <= 19) return 'Mercedes-Benz Sprinter - 19';
     if (pax <= 25) return 'Mini Bus - 25';

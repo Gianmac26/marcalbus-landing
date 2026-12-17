@@ -14,7 +14,9 @@
     '/alquiler-de-buses-lima.html': 'alquiler_de_buses',
     '/traslados-turisticos-peru.html': 'traslados_turisticos',
     '/peru-private-transfers.html': 'traslados_turisticos',
-    '/cusco-ollantaytambo-private-transfer.html': 'cusco_ollantaytambo'
+    '/cusco-ollantaytambo-private-transfer.html': 'cusco_ollantaytambo',
+    '/transfer-cusco': 'traslados_cusco',
+    '/transfer-cusco.html': 'traslados_cusco'
   };
 
   // contactForm: la opcion del select manda si coincide; si no, el servicio de la pagina (SERVICES).

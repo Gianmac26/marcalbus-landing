@@ -1,4 +1,5 @@
-/* Menú desplegable "Servicios": hover/teclado en escritorio, tap en móvil */
+/* Menús desplegables del header (Servicios, Turismo Nacional, Rutas): hover/teclado en escritorio, tap en móvil.
+   Los triggers con data-toggle-only no navegan: en escritorio el clic deja el menú abierto. */
 (function () {
   var dds = document.querySelectorAll('.nav-dropdown');
   if (!dds.length) return;
@@ -10,8 +11,14 @@
       trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
     trigger.addEventListener('click', function (e) {
-      if (!touchMode.matches) return; // escritorio: el clic va a la sección Servicios
+      var toggleOnly = trigger.hasAttribute('data-toggle-only');
+      if (!touchMode.matches && !toggleOnly) return; // escritorio: el clic va al destino del trigger
       e.preventDefault();
+      if (!touchMode.matches) { // escritorio: el clic solo asegura que el menú quede visible
+        dd.classList.remove('is-dismissed');
+        trigger.setAttribute('aria-expanded', 'true');
+        return;
+      }
       setOpen(!dd.classList.contains('is-open'));
     });
     dd.addEventListener('mouseenter', function () { if (!touchMode.matches && !dd.classList.contains('is-dismissed')) trigger.setAttribute('aria-expanded', 'true'); });

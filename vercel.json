@@ -10,6 +10,12 @@
     { "src": "favicon.ico", "use": "@vercel/static" },
     { "src": "blog/*.html", "use": "@vercel/static" }
   ],
+  "redirects": [
+    { "source": "/transfer-cusco.html", "destination": "/transfer-cusco", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/transfer-cusco", "destination": "/transfer-cusco.html" }
+  ],
   "headers": [
     {
       "source": "/img/(.*)",

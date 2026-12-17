@@ -84,7 +84,17 @@
   </url>
   <url>
     <loc>https://marcalbus.com/cusco-ollantaytambo-private-transfer.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marcalbus.com/cusco-ollantaytambo-private-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marcalbus.com/transfer-cusco"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marcalbus.com/transfer-cusco</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marcalbus.com/cusco-ollantaytambo-private-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://marcalbus.com/transfer-cusco"/>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

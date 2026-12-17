@@ -14,12 +14,12 @@
       e.preventDefault();
       setOpen(!dd.classList.contains('is-open'));
     });
-    dd.addEventListener('mouseenter', function () { if (!touchMode.matches) { dd.classList.remove('is-dismissed'); trigger.setAttribute('aria-expanded', 'true'); } });
-    dd.addEventListener('mouseleave', function () { if (!touchMode.matches) trigger.setAttribute('aria-expanded', 'false'); });
+    dd.addEventListener('mouseenter', function () { if (!touchMode.matches && !dd.classList.contains('is-dismissed')) trigger.setAttribute('aria-expanded', 'true'); });
+    dd.addEventListener('mouseleave', function () { dd.classList.remove('is-dismissed'); if (!touchMode.matches) trigger.setAttribute('aria-expanded', 'false'); });
     dd.addEventListener('focusin', function () { if (!touchMode.matches && !dd.classList.contains('is-dismissed')) trigger.setAttribute('aria-expanded', 'true'); });
     dd.addEventListener('focusout', function (e) {
       if (dd.contains(e.relatedTarget)) return;
-      dd.classList.remove('is-dismissed');
+      if (!dd.matches(':hover')) dd.classList.remove('is-dismissed');
       if (!touchMode.matches) trigger.setAttribute('aria-expanded', 'false');
     });
     dd.addEventListener('keydown', function (e) {
@@ -27,6 +27,13 @@
       setOpen(false);
       dd.classList.add('is-dismissed');
       trigger.focus();
+    });
+    dd.querySelectorAll('.nav-submenu a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        setOpen(false);
+        dd.classList.add('is-dismissed');
+        if (!touchMode.matches) a.blur();
+      });
     });
     document.addEventListener('click', function (e) { if (!dd.contains(e.target)) setOpen(false); });
   });

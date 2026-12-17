@@ -10,6 +10,14 @@
     { "src": "favicon.ico", "use": "@vercel/static" },
     { "src": "blog/*.html", "use": "@vercel/static" }
   ],
+  "redirects": [
+    { "source": "/transfer-cusco.html", "destination": "/transfer-cusco", "permanent": true },
+    { "source": "/transfer-arequipa.html", "destination": "/transfer-arequipa", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/transfer-cusco", "destination": "/transfer-cusco.html" },
+    { "source": "/transfer-arequipa", "destination": "/transfer-arequipa.html" }
+  ],
   "headers": [
     {
       "source": "/img/(.*)",

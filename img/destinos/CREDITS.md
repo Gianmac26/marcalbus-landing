@@ -11,3 +11,13 @@ Solo se versionan los WebP (480, 800 y 1200 px). Los originales viven en `img/de
 | r5 Puno / Titicaca | `titicaca-480.webp`, `titicaca-800.webp`, `titicaca-1200.webp` | `pexels-cristian-quinones-ramirez-28034052.jpg` (guardado como `pexels-cristian-quinones-ramirez-1641312537-28034052.jpg`) | Cristian Quiñones Ramirez | Pexels | https://www.pexels.com/es-es/foto/paisaje-montanas-naturaleza-cielo-28034052/ | Licencia Pexels |
 | r6 Huaraz | `huaraz-480.webp`, `huaraz-800.webp`, `huaraz-1200.webp` | `alvaro-mendoza-Y9kJwk5tywE-unsplash.jpg` | Álvaro Mendoza | Unsplash | https://unsplash.com/es/fotos/lago-turquesa-debajo-de-montanas-nevadas-con-cascada-Y9kJwk5tywE | Licencia Unsplash |
 | r7 Ruta personalizada | `personalizada-480.webp`, `personalizada-800.webp`, `personalizada-1200.webp` | `thomas-gaertner-kX2_Waoo-m4-unsplash.jpg` | Thomas Gaertner | Unsplash | https://unsplash.com/es/fotos/carretera-de-hormigon-gris-cerca-de-las-montanas-marrones-bajo-el-cielo-azul-durante-el-dia-kX2_Waoo-m4 | Licencia Unsplash |
+
+## Imágenes generadas con IA (landing /transfer-arequipa)
+
+Generadas el 17 dic 2026 con la herramienta de imágenes de Canva (cuenta de Gian) y exportadas desde el diseño `DAHeAZTKLjQ`. No son fotos reales ni muestran vehículos o logos.
+
+| Archivo | Contenido |
+|---|---|
+| `arequipa-plaza-480/800/1200.webp` | Plaza de Armas de Arequipa con el Misti |
+| `arequipa-santa-catalina-480/800/1200.webp` | Calle del Monasterio de Santa Catalina |
+| `colca-480/800/1200.webp` | Cañón del Colca con cóndor |

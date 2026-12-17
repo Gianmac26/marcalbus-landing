@@ -1,6 +1,6 @@
   
     const MARCALBUS_CONFIG = {
-      whatsappNumber: '51928672932'
+      whatsappNumber: '12059476311'
     };
 
     function openWhatsApp(message) {

@@ -137,7 +137,7 @@
     var href = (a.getAttribute('href') || '').toLowerCase();
     var payload;
 
-    if (href.indexOf('wa.me/51928672932') !== -1 || href.indexOf('api.whatsapp.com') !== -1) {
+    if (href.indexOf('wa.me/12059476311') !== -1 || href.indexOf('api.whatsapp.com') !== -1) {
       payload = { event: 'whatsapp_click' };
     } else if (href.indexOf('tel:') === 0) {
       payload = { event: 'phone_click' };

@@ -53,6 +53,13 @@
     return formName === 'traslado' ? 'traslado' : 'contacto';
   }
 
+  // Copia del evento a la segunda propiedad GA4 (G-22S6GY7S1P, gtag.js directo en el <head>).
+  // Usa su propia cola (dataLayerGA4): un gtag('event') en dataLayer tambien activaria GTM
+  // y duplicaria la conversion en G-9V515LS8VM.
+  function ga4Event(name, params) {
+    if (typeof window.gtagGA4 === 'function') window.gtagGA4('event', name, params);
+  }
+
   function trackLead(formName) {
     formName = normalizeFormName(formName);
     var payload = {
@@ -67,6 +74,7 @@
     if (service) payload.service = service;
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(payload);
+    ga4Event('generate_lead', { form_name: payload.form_name });
     oaiqLead();
   }
 
@@ -157,6 +165,9 @@
     }
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(payload);
-    if (payload.event === 'whatsapp_click') oaiqLead();
+    if (payload.event === 'whatsapp_click') {
+      ga4Event('whatsapp_click', { service: payload.service });
+      oaiqLead();
+    }
   }, true);
 })();

@@ -59,12 +59,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <!-- Google tag (gtag.js) - MarcalBus GA4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-22S6GY7S1P"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-22S6GY7S1P&l=dataLayerGA4"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-22S6GY7S1P');
+  window.dataLayerGA4 = window.dataLayerGA4 || []; // cola propia: en la de GTM se duplicarian los eventos
+  function gtagGA4(){dataLayerGA4.push(arguments);}
+  gtagGA4('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
+  try{if(localStorage.getItem('marcalbus_consent')==='granted'){gtagGA4('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'})}}catch(e){}
+  gtagGA4('js', new Date());
+  gtagGA4('config', 'G-22S6GY7S1P');
 </script>
 </head>
 <body>
@@ -156,7 +158,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </footer>
 
   <script src="/assets/consent.js?v=20261119" defer></script>
-  <script src="/assets/tracking.js?v=20261217b" defer></script>
+  <script src="/assets/tracking.js?v=20261222" defer></script>
 </body>
 </html>
 <!-- Revisar con asesor legal antes de producción -->
